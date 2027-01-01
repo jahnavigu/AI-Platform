@@ -1,28 +1,28 @@
+﻿
 
-
-\# End-to-End QA Testing Report
-
-
-
-\*\*Project:\*\* AI-Powered Lead Intelligence, CRM \& Outreach Automation Platform  
-
-\*\*Version:\*\* Lead Intelligence v1.0  
-
-\*\*Testing Type:\*\* Manual Functional Testing and Frontend Automated Testing  
-
-\*\*Date:\*\* 1 January 2027  
-
-\*\*Tester:\*\* Jahnavi  
-
-\*\*Repository:\*\* AI-Platform
+# End-to-End QA Testing Report
 
 
 
-\---
+**Project:** AI-Powered Lead Intelligence, CRM & Outreach Automation Platform  
+
+**Version:** Lead Intelligence v1.0  
+
+**Testing Type:** Manual Functional Testing and Frontend Automated Testing  
+
+**Date:** 1 January 2027  
+
+**Tester:** Jahnavi  
+
+**Repository:** AI-Platform
 
 
 
-\## 1. Objective
+---
+
+
+
+## 1. Objective
 
 
 
@@ -34,7 +34,7 @@ No application source-code fixes were performed as part of this testing activity
 
 
 
-\## 2. Test Environment
+## 2. Test Environment
 
 
 
@@ -58,11 +58,11 @@ No application source-code fixes were performed as part of this testing activity
 
 | Python Environment | Virtual environment |
 
-| Frontend Mode Configuration | VITE\_USE\_MOCKS=true |
+| Frontend Mode Configuration | VITE_USE_MOCKS=true |
 
 
 
-\## 3. Testing Scope
+## 3. Testing Scope
 
 
 
@@ -70,41 +70,41 @@ The following modules were included in testing:
 
 
 
-\- User authentication and role-based access
+- User authentication and role-based access
 
-\- Lead Pipeline and Discovery
+- Lead Pipeline and Discovery
 
-\- Hackathons
+- Hackathons
 
-\- My Leads
+- My Leads
 
-\- Enrichment Queue
+- Enrichment Queue
 
-\- Enrichment History
+- Enrichment History
 
-\- HR Contacts
+- HR Contacts
 
-\- Campaign Manager
+- Campaign Manager
 
-\- Suppression List
+- Suppression List
 
-\- System Health
+- System Health
 
-\- Error Center
+- Error Center
 
-\- Admin Settings
+- Admin Settings
 
-\- UI Kitchen Sink
+- UI Kitchen Sink
 
-\- Frontend automated tests and production build
-
-
-
-\## 4. Test Execution Summary
+- Frontend automated tests and production build
 
 
 
-\### 4.1 Authentication and Role Testing
+## 4. Test Execution Summary
+
+
+
+### 4.1 Authentication and Role Testing
 
 
 
@@ -124,11 +124,11 @@ The following modules were included in testing:
 
 
 
-\*\*Note:\*\* The initial Campaign Manager login attempt failed because the backend was not running and an incorrect demo email was used. After starting the backend and using `campaigns@example.com`, login succeeded.
+**Note:** The initial Campaign Manager login attempt failed because the backend was not running and an incorrect demo email was used. After starting the backend and using `campaigns@example.com`, login succeeded.
 
 
 
-\### 4.2 Functional Testing
+### 4.2 Functional Testing
 
 
 
@@ -162,7 +162,7 @@ The following modules were included in testing:
 
 
 
-\### 4.3 Automated Frontend Testing
+### 4.3 Automated Frontend Testing
 
 
 
@@ -170,15 +170,15 @@ Previously executed frontend test results:
 
 
 
-\- Test files: 19 passed.
+- Test files: 19 passed.
 
-\- Test cases: 199 passed.
+- Test cases: 199 passed.
 
-\- Production build completed successfully.
+- Production build completed successfully.
 
-\- Build processed 1,549 modules.
+- Build processed 1,549 modules.
 
-\- React Router future-compatibility warnings were observed.
+- React Router future-compatibility warnings were observed.
 
 
 
@@ -186,37 +186,37 @@ These automated results do not replace manual end-to-end verification.
 
 
 
-\## 5. Defects Identified
+## 5. Defects Identified
 
 
 
-\### BUG-001: Campaign Manager Navigation Opens Draft Review Without Required Context
+### BUG-001: Campaign Manager Navigation Opens Draft Review Without Required Context
 
 
 
-\*\*Severity:\*\* High
+**Severity:** High
 
 
 
-\*\*Module:\*\* Campaign Manager
+**Module:** Campaign Manager
 
 
 
-\*\*Steps to Reproduce:\*\*
+**Steps to Reproduce:**
 
 
 
-1\. Log in as Admin.
+1. Log in as Admin.
 
-2\. Select Campaign Manager from the sidebar.
+2. Select Campaign Manager from the sidebar.
 
-3\. Observe the page that opens.
+3. Observe the page that opens.
 
-4\. Click the Campaign Manager back-navigation link.
+4. Click the Campaign Manager back-navigation link.
 
 
 
-\*\*Expected Result:\*\*
+**Expected Result:**
 
 
 
@@ -224,11 +224,11 @@ The Campaign Manager dashboard or campaign listing should open, and the back-nav
 
 
 
-\*\*Actual Result:\*\*
+**Actual Result:**
 
 
 
-The application opens the AI Draft Review \& Editor page and displays:
+The application opens the AI Draft Review & Editor page and displays:
 
 
 
@@ -244,7 +244,7 @@ The back-navigation link does not return to the Campaign Manager page.
 
 
 
-\*\*Impact:\*\*
+**Impact:**
 
 
 
@@ -252,41 +252,41 @@ Users cannot access the Campaign Manager through the expected navigation flow.
 
 
 
-\---
+---
 
 
 
-\### BUG-002: System Health Dashboard Refresh Controls Do Not Work
+### BUG-002: System Health Dashboard Refresh Controls Do Not Work
 
 
 
-\*\*Severity:\*\* High
+**Severity:** High
 
 
 
-\*\*Module:\*\* System Health
+**Module:** System Health
 
 
 
-\*\*Steps to Reproduce:\*\*
+**Steps to Reproduce:**
 
 
 
-1\. Log in as Admin.
+1. Log in as Admin.
 
-2\. Open System Health.
+2. Open System Health.
 
-3\. Observe the dashboard metrics.
+3. Observe the dashboard metrics.
 
-4\. Click Refresh Now.
+4. Click Refresh Now.
 
-5\. Open the Source Health Monitoring panel.
+5. Open the Source Health Monitoring panel.
 
-6\. Click its Refresh control.
+6. Click its Refresh control.
 
 
 
-\*\*Expected Result:\*\*
+**Expected Result:**
 
 
 
@@ -294,25 +294,25 @@ Dashboard metrics and source health information should refresh and display updat
 
 
 
-\*\*Actual Result:\*\*
+**Actual Result:**
 
 
 
-\- Dashboard Refresh Now does not update the displayed information.
+- Dashboard Refresh Now does not update the displayed information.
 
-\- Source Health Refresh does not work.
+- Source Health Refresh does not work.
 
-\- n8n Workflow Engine displays `Failed to fetch`.
+- n8n Workflow Engine displays `Failed to fetch`.
 
-\- Database Connection displays `Failed to fetch`.
+- Database Connection displays `Failed to fetch`.
 
-\- Errors (Last 24 Hours) displays `Failed to fetch`.
+- Errors (Last 24 Hours) displays `Failed to fetch`.
 
-\- Scraper Queue displayed 6 pending items and Healthy status.
+- Scraper Queue displayed 6 pending items and Healthy status.
 
 
 
-\*\*Impact:\*\*
+**Impact:**
 
 
 
@@ -320,41 +320,41 @@ Users cannot reliably refresh or monitor system health information.
 
 
 
-\---
+---
 
 
 
-\### BUG-003: UI Kitchen Sink Interactive Components Do Not Function Correctly
+### BUG-003: UI Kitchen Sink Interactive Components Do Not Function Correctly
 
 
 
-\*\*Severity:\*\* Medium
+**Severity:** Medium
 
 
 
-\*\*Module:\*\* UI Kitchen Sink
+**Module:** UI Kitchen Sink
 
 
 
-\*\*Steps to Reproduce:\*\*
+**Steps to Reproduce:**
 
 
 
-1\. Log in to the application.
+1. Log in to the application.
 
-2\. Open UI Kitchen Sink.
+2. Open UI Kitchen Sink.
 
-3\. Test the displayed buttons and modal.
+3. Test the displayed buttons and modal.
 
-4\. Test the search input and email validation.
+4. Test the search input and email validation.
 
-5\. Test the source dropdown.
+5. Test the source dropdown.
 
-6\. Test the retry interaction.
+6. Test the retry interaction.
 
 
 
-\*\*Expected Result:\*\*
+**Expected Result:**
 
 
 
@@ -362,25 +362,25 @@ Buttons, modal, search, validation, dropdown and retry interactions should behav
 
 
 
-\*\*Actual Result:\*\*
+**Actual Result:**
 
 
 
-\- Several buttons did not respond as expected.
+- Several buttons did not respond as expected.
 
-\- Modal interaction did not work.
+- Modal interaction did not work.
 
-\- Search interaction did not work.
+- Search interaction did not work.
 
-\- Email validation did not work.
+- Email validation did not work.
 
-\- Source dropdown did not work.
+- Source dropdown did not work.
 
-\- Retry displayed a browser alert containing `retrying`.
+- Retry displayed a browser alert containing `retrying`.
 
 
 
-\*\*Impact:\*\*
+**Impact:**
 
 
 
@@ -388,37 +388,37 @@ The demonstration page does not provide the expected interactive behaviour for s
 
 
 
-\---
+---
 
 
 
-\### OBS-001: Lead Pipeline Remains in Loading State During Backend-Enabled Testing
+### OBS-001: Lead Pipeline Remains in Loading State During Backend-Enabled Testing
 
 
 
-\*\*Severity:\*\* Medium - Pending Investigation
+**Severity:** Medium - Pending Investigation
 
 
 
-\*\*Module:\*\* Lead Pipeline
+**Module:** Lead Pipeline
 
 
 
-\*\*Steps to Reproduce:\*\*
+**Steps to Reproduce:**
 
 
 
-1\. Start the FastAPI backend.
+1. Start the FastAPI backend.
 
-2\. Log in as Campaign Manager.
+2. Log in as Campaign Manager.
 
-3\. Open Lead Pipeline.
+3. Open Lead Pipeline.
 
-4\. Observe the lead records area.
+4. Observe the lead records area.
 
 
 
-\*\*Expected Result:\*\*
+**Expected Result:**
 
 
 
@@ -426,7 +426,7 @@ Lead records should load and display successfully.
 
 
 
-\*\*Actual Result:\*\*
+**Actual Result:**
 
 
 
@@ -438,7 +438,7 @@ The exact failing API request and root cause were not established during this te
 
 
 
-\*\*Impact:\*\*
+**Impact:**
 
 
 
@@ -446,11 +446,11 @@ The user cannot reliably access page data during this testing session.
 
 
 
-\*\*Note:\*\* This observation requires further investigation before being classified as a confirmed application defect.
+**Note:** This observation requires further investigation before being classified as a confirmed application defect.
 
 
 
-\## 6. Backend Verification
+## 6. Backend Verification
 
 
 
@@ -506,25 +506,25 @@ The direct authentication request successfully returned an access token.
 
 
 
-\## 7. Testing Limitations
+## 7. Testing Limitations
 
 
 
-\- Backend-enabled end-to-end data loading could not be fully verified.
+- Backend-enabled end-to-end data loading could not be fully verified.
 
-\- The exact cause of the repeated frontend fetch failures was not established.
+- The exact cause of the repeated frontend fetch failures was not established.
 
-\- Developer-role testing was not completed.
+- Developer-role testing was not completed.
 
-\- External integrations and real email dispatch were not tested.
+- External integrations and real email dispatch were not tested.
 
-\- No source-code modifications or defect fixes were performed.
+- No source-code modifications or defect fixes were performed.
 
-\- Some functional checks were performed in mock mode, so their results should not be interpreted as proof of successful backend integration.
+- Some functional checks were performed in mock mode, so their results should not be interpreted as proof of successful backend integration.
 
 
 
-\## 8. Overall Conclusion
+## 8. Overall Conclusion
 
 
 
@@ -544,7 +544,8 @@ The findings have been documented with reproduction steps, expected behaviour, a
 
 
 
-\*\*Testing Outcome:\*\* Partially Passed - Defects Identified.
+**Testing Outcome:** Partially Passed - Defects Identified.
+
 
 
 
